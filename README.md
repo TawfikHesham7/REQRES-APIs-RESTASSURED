@@ -1,4 +1,4 @@
-# API Testing Project using postman V 1.0.0 
+# API Testing Project using RestAssured V 1.0.0 
 
 ## 1. Title and Description
 In this repo we will introduce the backend testing for APIs for Reqres included testing scripts using **restassured** 
