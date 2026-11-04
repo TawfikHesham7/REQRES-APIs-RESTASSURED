@@ -15,9 +15,9 @@ Note :-
 ## 3. Common Usage Information
 **Running** each test script will contain group of test cases and each test case will be defined in a comment
 **This version** contains the following requests 
-1- List Users : it contains 7 objects and  this actual version conatins 5 objects 
+1- GET List Users : it contains 7 objects and  this actual version conatins 5 objects 
 obj#5 is an array it conatains ***2 indices only***  as data[0] & data[1]
-
+2- GET single User ***One 
 
 ## 4. Future Work
 __
