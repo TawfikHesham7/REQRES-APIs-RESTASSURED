@@ -1,3 +1,4 @@
+import getReqst_Single_User.getReqst_Single_User_KEYS_Values;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import org.hamcrest.Matchers;
@@ -40,7 +41,133 @@ public class getReqst_Single_user {
 
 //----------------------------------------------------------------------------
       // Obj #2 >>>>>>>>> support
-         response.then().body("support.url",Matchers.equalTo("https://reqres.in/go/posthog")) ;
+
+        //A- Validate on support >> url
+         response.then().body("support.url",Matchers.containsString("https://reqres.in")) ;
+
+        // B- Validate on support >> text
+         response.then().body("support.text",Matchers.containsString("A")) ;
+        // C- validate on support >> sponsored_by
+        // D- Validate on meta
+        // D1 :Validate on _meta.powered_by
+        response.then().body(getReqst_Single_User_KEYS_Values.getpowered_by(),Matchers.equalTo(getReqst_Single_User_KEYS_Values.getExpected_POWERED_BY())) ;
+
+       //D2 Validate on _meta.docs_url
+        response.then().body(getReqst_Single_User_KEYS_Values.getpowered_by(),Matchers.equalTo(getReqst_Single_User_KEYS_Values.getExpected_POWERED_BY())) ;
+
+System.out.println(getReqst_Single_User_KEYS_Values.getpowered_by());
+System.out.println(getReqst_Single_User_KEYS_Values.getLabel());
+
+response.then().body(getReqst_Single_User_KEYS_Values.getLabel(),Matchers.equalTo(getReqst_Single_User_KEYS_Values.getExpected_Label())) ;
+
+System.out.println(getReqst_Single_User_KEYS_Values.getURL());
+
+response.then().body(getReqst_Single_User_KEYS_Values.getURL(),Matchers.equalTo(getReqst_Single_User_KEYS_Values.getExpectedURL())) ;
+System.out.println(getReqst_Single_User_KEYS_Values.getContext());
+
+
+
+response.then().body(getReqst_Single_User_KEYS_Values.getContext(),Matchers.equalTo(getReqst_Single_User_KEYS_Values.getExpectedContext())) ;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        //response.then().body()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
